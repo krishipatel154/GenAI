@@ -2,6 +2,8 @@ langchain
 langchain-openai
 langchain-google-genai
 langchain-anthropic
+langchain-huggingface
 dotenv
 
 openai
+transformers
